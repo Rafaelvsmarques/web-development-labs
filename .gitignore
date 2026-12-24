@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.sqlite3
+.env
+*.pyc
+service-orders/orders/static/orders/bootstrap.min.css
+.angular/

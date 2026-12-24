@@ -1,0 +1,4 @@
+export const products=[{id:1,name:'Teclado compacto',category:'Periféricos',price:15990},{id:2,name:'Switch 8 portas',category:'Redes',price:22900},{id:3,name:'SSD 480 GB',category:'Armazenamento',price:23990},{id:4,name:'Mouse USB',category:'Periféricos',price:4990},{id:5,name:'Adaptador Ethernet',category:'Redes',price:8990}];
+export const filterProducts=(list,query,category)=>list.filter(p=>p.name.toLocaleLowerCase('pt-BR').includes(query.trim().toLocaleLowerCase('pt-BR'))&&(!category||p.category===category));
+export const cartTotal=(cart,list)=>list.reduce((total,p)=>total+(cart[p.id]||0)*p.price,0);
+export function changeQuantity(cart,id,delta){const next={...cart};const quantity=Math.max(0,Math.min(9,(next[id]||0)+delta));if(quantity)next[id]=quantity;else delete next[id];return next;}

@@ -1,0 +1,1 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {quote} from './quote.mjs';test('orçamento demonstrativo',()=>{assert.equal(quote('maintenance',3),36000);assert.throws(()=>quote('setup',21));assert.throws(()=>quote('constructor',1));});

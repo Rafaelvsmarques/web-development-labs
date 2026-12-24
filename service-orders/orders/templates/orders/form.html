@@ -1,0 +1,1 @@
+{% extends "orders/base.html" %}{% block content %}<a href="{% url 'orders' %}">Voltar</a><h2>Nova ordem</h2><form method="post">{% csrf_token %}{{form.as_p}}<button class="btn btn-primary">Salvar</button></form>{% endblock %}

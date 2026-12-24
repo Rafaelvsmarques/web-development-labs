@@ -1,0 +1,2 @@
+export function search(data,query){const term=query.trim().toLocaleLowerCase('pt-BR');return data.filter(item=>[item.name,item.department,item.channel].some(word=>word.toLocaleLowerCase('pt-BR').includes(term)));}
+export function validate(data){if(!Array.isArray(data)||!data.every(x=>Number.isInteger(x.id)&&['name','department','channel'].every(k=>typeof x[k]==='string')))throw new Error('Resposta inválida');return data;}

@@ -1,0 +1,1 @@
+const rates={maintenance:12000,network:18000,setup:9000};export function quote(service,units){if(!Object.hasOwn(rates,service)||!Number.isInteger(units)||units<1||units>20)throw new Error('Selecione de 1 a 20 equipamentos.');return rates[service]*units;}
