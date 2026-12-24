@@ -31,7 +31,7 @@ node --experimental-strip-types --test admin-dashboard/src/metrics.test.ts
 python -m compileall -q service-orders inventory-api
 ```
 
-A lógica JavaScript/TypeScript foi validada localmente (7 testes passaram). A compilação sintática Python passou; não equivale a executar Django. Builds de frameworks, testes Django, PostgreSQL e navegador dependem de instalação/CI e devem ser verificados antes de declará-los aprovados. Consulte as execuções de CI deste repositório. Sem implantação pública ou compromisso financeiro.
+A lógica JavaScript/TypeScript foi validada localmente (7 testes passaram). A compilação sintática Python passou. [CI de 24/12/2026 — 7/7 jobs aprovados](https://github.com/Rafaelvsmarques/web-development-labs/actions/runs/51658278893): testes de despesas, builds e testes React, Angular, Vue e Tailwind, migrações/verificações/testes Django e DRF com SQLite. PostgreSQL opcional, Bootstrap local e navegador ponta a ponta ainda não foram verificados. Sem implantação pública ou compromisso financeiro.
 
 ## Próximo passo
 
