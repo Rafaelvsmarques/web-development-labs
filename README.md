@@ -40,3 +40,9 @@ A lógica JavaScript/TypeScript foi validada localmente (7 testes passaram). A c
 ## English
 
 Seven independent, documented frontend and backend learning labs with synthetic data and disclosed AI assistance. Each directory has its own instructions; install only the project you want to run. The original references remain credited. The labs are not client projects, classroom submissions or production deployments. See the CI evidence, the 21-project learning path and the proposed integrated IT management project above.
+
+## Fundamentos de Python / Python fundamentals
+
+[Calculadora, conversor e controle de notas](python-basics/) — três práticas iniciantes independentes, com biblioteca padrão e testes. Three beginner learning exercises with standard-library Python and tests.
+
+[Continuação da trilha acadêmica: 24 itens](docs/CONTINUACAO_24_PROJETOS.md) · [Continuation of the learning path](docs/CONTINUACAO_24_PROJETOS.md).
