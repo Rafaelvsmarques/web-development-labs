@@ -27,3 +27,33 @@ A seleção combina projetos novos de aprendizado, evolução de trabalhos indep
 | 21 | [Núcleo TI](PROJETO_INTEGRADOR.md) | Escopo integrador proposto; ainda não implementado |
 
 A seleção não pressupõe autoria integral dos exercícios de curso. Não altera nenhum histórico nem certifica competências em formação. Os quatro trabalhos de evolução devem manter issues abertas enquanto os critérios de aceite não forem comprovados.
+
+## English — technical learning path
+
+21 selected learning projects: new labs, enhancements, preserved course forks and a proposed integrator. Not 21 new repositories or production systems. Original attributions and histories remain intact.
+
+| # | Project | Skills and status |
+|---:|---|---|
+| 1 | [Controle de despesas](../expense-tracker/) | JavaScript, DOM, LocalStorage — new learning code |
+| 2 | [Catálogo de equipamentos](../product-catalog/) | React, Vite — new learning code |
+| 3 | [Painel administrativo](../admin-dashboard/) | Angular, TypeScript — new learning code |
+| 4 | [Consulta de serviços](../api-browser/) | Vue, fetch, JSON — new learning code |
+| 5 | [Oficina Digital](../service-landing/) | HTML, Tailwind, JavaScript — new learning code |
+| 6 | [Ordens de serviço](../service-orders/) | Django, ORM, templates, optional Bootstrap — new learning code |
+| 7 | [Inventário](../inventory-api/) | DRF, SQL, optional PostgreSQL — new learning code |
+| 8 | [SupportOps AI](https://github.com/Rafaelvsmarques/supportops-ai) | Support and retrieval — optional local model enhancement |
+| 9 | [InfraWatch](https://github.com/Rafaelvsmarques/infrawatch) | Observability — Prometheus enhancement |
+| 10 | [Evidence Ledger](https://github.com/Rafaelvsmarques/evidence-ledger) | Forensics — encryption and independent anchor enhancement |
+| 11 | [DocFlow](https://github.com/Rafaelvsmarques/docflow) | Document processing — resource limits and OCR enhancement |
+| 12 | [Projeto Login](https://github.com/Rafaelvsmarques/projeto-login) | Existing course fork: HTML/CSS form; no verified authentication |
+| 13 | [Projeto Android](https://github.com/Rafaelvsmarques/projeto-android) | Existing course fork: HTML/CSS website |
+| 14 | [Projeto Cordel](https://github.com/Rafaelvsmarques/projeto-cordel) | Existing course fork: typography and CSS; original credits preserved |
+| 15 | [Projeto Social](https://github.com/Rafaelvsmarques/projeto-social) | Existing course fork: iframe and layout |
+| 16 | [Projeto Site](https://github.com/Rafaelvsmarques/projeto-site) | Existing course fork: Git/GitHub exercises |
+| 17 | [PHP moderno](https://github.com/Rafaelvsmarques/php-moderno) | Existing PHP course fork |
+| 18 | [CRUD PHP/MySQL](https://github.com/Rafaelvsmarques/CRUDemPHPeMysql) | Legacy CRUD and documented modernization |
+| 19 | [Trilha MG](https://github.com/Rafaelvsmarques/trilha-mg) | AI governance and preserved demo |
+| 20 | [API Incident Lab](https://github.com/Rafaelvsmarques/api-incident-lab) | API diagnostics, tests and integration |
+| 21 | [Núcleo TI](PROJETO_INTEGRADOR.md) | Proposed integrator scope; not implemented |
+
+Do not treat course forks as fully original work. Technical issues remain open until their acceptance criteria are demonstrated.

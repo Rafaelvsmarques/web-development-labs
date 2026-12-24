@@ -10,3 +10,7 @@ python manage.py runserver 127.0.0.1:8000
 python manage.py test
 ```
 Ative o ambiente virtual antes de instalar. Acesse /api/assets/ e autentique-se pela interface DRF após iniciar o servidor. Credenciais locais apenas; DEBUG habilitado para laboratório.
+
+## English
+
+Authenticated Django REST Framework CRUD for synthetic equipment, unique asset code, filters, search and pagination. SQLite by default; optional PostgreSQL via the environment variables above, untested in this phase. Activate the virtual environment before installing. Access /api/assets/ after starting and authenticate using DRF. Demo-only credentials; no detailed RBAC, audit logging or TLS.

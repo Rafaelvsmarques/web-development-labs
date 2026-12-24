@@ -36,3 +36,7 @@ A lógica JavaScript/TypeScript foi validada localmente (7 testes passaram). A c
 ## Próximo passo
 
 [Escopo do projeto integrador](docs/PROJETO_INTEGRADOR.md) · [Trilha de 21 projetos](docs/TRILHA_21_PROJETOS.md) · [Portfólio interativo](https://rafaelvsmarques.github.io/).
+
+## English
+
+Seven independent, documented frontend and backend learning labs with synthetic data and disclosed AI assistance. Each directory has its own instructions; install only the project you want to run. The original references remain credited. The labs are not client projects, classroom submissions or production deployments. See the CI evidence, the 21-project learning path and the proposed integrated IT management project above.

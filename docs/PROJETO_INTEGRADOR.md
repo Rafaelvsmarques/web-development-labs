@@ -77,3 +77,7 @@ Esta matriz cobre as formações e cursos identificados no currículo e nos rela
 - Demonstração compreensível em 5 minutos: abertura do chamado, inventário associado, triagem, mudança aprovada, métrica e recomendação com fonte.
 - Relatório de gestão com backlog, indicadores e plano de melhoria.
 - README bilíngue conciso, transparência sobre assistência por IA e fontes. 
+
+## English — integrator scope
+
+Original portfolio proposal: integrated IT and applied AI management platform. It is a scope, not an implemented product. Proposed modules cover asset inventory, service desk, incident tracking, observability, change management, documents, simulated evidence and governance metrics. Optional local AI offers grounded assistance with human review; essential workflows operate without an LLM. Suggested stack: Angular/TypeScript, Django REST, SQLite/PostgreSQL, local observability and reproducible automated tests. Use only synthetic data, no paid services, no production or institutional compliance claims. Acceptance: clean installation, migrations, permissions and CRUD tests, traceability, reproducible metrics, documented AI evaluation when actually run, and a concise bilingual README.
