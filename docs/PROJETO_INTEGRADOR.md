@@ -81,3 +81,7 @@ Esta matriz cobre as formações e cursos identificados no currículo e nos rela
 ## English — integrator scope
 
 Original portfolio proposal: integrated IT and applied AI management platform. It is a scope, not an implemented product. Proposed modules cover asset inventory, service desk, incident tracking, observability, change management, documents, simulated evidence and governance metrics. Optional local AI offers grounded assistance with human review; essential workflows operate without an LLM. Suggested stack: Angular/TypeScript, Django REST, SQLite/PostgreSQL, local observability and reproducible automated tests. Use only synthetic data, no paid services, no production or institutional compliance claims. Acceptance: clean installation, migrations, permissions and CRUD tests, traceability, reproducible metrics, documented AI evaluation when actually run, and a concise bilingual README.
+
+## Implementação incremental — 24/12/2026
+
+[MVP 0.1](../nucleo-ti/) — login, ativos, chamados, painel Django e API REST; migração e testes incluídos. A arquitetura Angular e demais módulos ainda são futuros. Consultar CI antes de declarar aprovação. The first implementation slice is available; the full scope remains planned.

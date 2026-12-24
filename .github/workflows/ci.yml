@@ -55,3 +55,18 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m unittest discover -s python-basics -v
+
+  nucleo-ti:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: nucleo-ti
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python manage.py makemigrations --check --dry-run
+      - run: python manage.py check
+      - run: python manage.py test

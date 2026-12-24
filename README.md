@@ -46,3 +46,7 @@ Seven independent, documented frontend and backend learning labs with synthetic 
 [Calculadora, conversor e controle de notas](python-basics/) — três práticas iniciantes independentes, com biblioteca padrão e testes. Three beginner learning exercises with standard-library Python and tests.
 
 [Continuação da trilha acadêmica: 24 itens](docs/CONTINUACAO_24_PROJETOS.md) · [Continuation of the learning path](docs/CONTINUACAO_24_PROJETOS.md).
+
+## Núcleo TI — MVP incremental
+
+[Primeiro recorte funcional em implementação](nucleo-ti/) — login, ativos, chamados, API REST e dashboard Django/SQLite. Angular e demais módulos permanecem no planejamento. See the MVP instructions and limitations.
